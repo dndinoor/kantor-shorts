@@ -1,0 +1,8 @@
+-- Data awal TIDAK disimpan sebagai SQL statis, karena setiap save game harus memiliki salinan data sendiri
+-- (multi-save, relasi komposit (save_id, id)). Sumber tunggal data awal: server/services/starterData.js.
+--
+--   * Dari UI        : tombol "Game baru".
+--   * Dari CLI       : npm run db:seed ["Nama save"]
+--   * Dari API       : POST /api/saves  { "name": "...", "company_name": "..." }
+--
+-- File ini sengaja hanya berisi dokumentasi agar tidak ada dua sumber data awal yang bisa berbeda.

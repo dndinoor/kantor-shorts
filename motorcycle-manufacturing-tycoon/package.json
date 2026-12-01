@@ -1,0 +1,21 @@
+{
+  "name": "motorcycle-manufacturing-tycoon",
+  "version": "0.2.0",
+  "description": "Motorcycle Manufacturing Tycoon (MMT) - simulasi manajemen pabrik sepeda motor (turn-based, Indonesia).",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "db:migrate": "node database/migrate.js",
+    "db:seed": "node database/seed.js",
+    "db:schema": "node database/build-schema.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}
